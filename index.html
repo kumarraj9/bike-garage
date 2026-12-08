@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MotoMitra — Doorstep Two-Wheeler Care | Pre-Launch Early Access</title>
+    <meta
+      name="description"
+      content="Register early interest for MotoMitra doorstep two-wheeler pickup and servicing. Share your preferred pickup date, time, and locality ahead of our launch."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#" class="brand" aria-label="MotoMitra home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <circle cx="6.5" cy="16.5" r="3.5" stroke="currentColor" stroke-width="2" />
+              <circle cx="17.5" cy="16.5" r="3.5" stroke="currentColor" stroke-width="2" />
+              <path
+                d="M6.5 16.5L10 9.5H14.5L17.5 16.5M10 9.5L8.5 6.5H6M14.5 9.5L16 6.5H18"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>MotoMitra</strong>
+            <span>Pre-Launch Validation</span>
+          </span>
+        </a>
+
+        <nav class="header-nav" aria-label="Primary">
+          <a href="#how-it-works">How It Works</a>
+          <a href="#register" class="btn btn-sm btn-primary">Register Interest</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <span class="pill-badge">
+              <span class="pill-dot" aria-hidden="true"></span>
+              Launching Soon • Early Access Waitlist
+            </span>
+            <h1>Reliable doorstep bike servicing, built around your schedule.</h1>
+            <p class="hero-subtitle">
+              MotoMitra picks up your two-wheeler from home or office, services it with vetted
+              mechanics, and drops it back. Join our pre-launch list and share your preferred pickup
+              window so we can prioritize your neighbourhood.
+            </p>
+            <div class="hero-actions">
+              <a href="#register" class="btn btn-primary btn-lg">Register Early Interest</a>
+              <a href="#how-it-works" class="btn btn-ghost btn-lg">See How It Works</a>
+            </div>
+            <p class="hero-note">
+              No payment required. Submitting this form records your interest and preferred pickup
+              request for post-launch confirmation.
+            </p>
+          </div>
+
+          <aside class="hero-card" aria-label="Pre-launch highlights">
+            <div class="hero-card__header">
+              <span class="tag-green">Pre-Launch Survey</span>
+              <h2>What Early Members Receive</h2>
+            </div>
+            <ul class="benefit-list">
+              <li>
+                <span class="benefit-icon" aria-hidden="true">✓</span>
+                <div>
+                  <strong>Priority Neighbourhood Rollout</strong>
+                  <span>Zones with early requests open first when MotoMitra goes live.</span>
+                </div>
+              </li>
+              <li>
+                <span class="benefit-icon" aria-hidden="true">✓</span>
+                <div>
+                  <strong>Doorstep Home or Office Pickup</strong>
+                  <span>Tell us where your two-wheeler is parked and your ideal 3-hour window.</span>
+                </div>
+              </li>
+              <li>
+                <span class="benefit-icon" aria-hidden="true">✓</span>
+                <div>
+                  <strong>Zero Obligation to Explore</strong>
+                  <span>Just browsing? Skip the calendar and sign up for launch updates only.</span>
+                </div>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section id="how-it-works" class="steps-section">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Pre-Launch Process</span>
+            <h2>How MotoMitra Early Registration Works</h2>
+          </div>
+          <div class="steps-grid">
+            <article class="step-card">
+              <span class="step-num">01</span>
+              <h3>Register Your Details</h3>
+              <p>Share your contact info and bike model—takes under a minute.</p>
+            </article>
+            <article class="step-card">
+              <span class="step-num">02</span>
+              <h3>Share Pickup Preference (Optional)</h3>
+              <p>
+                Pick a preferred date, time slot, and pickup address if you already have servicing
+                in mind.
+              </p>
+            </article>
+            <article class="step-card">
+              <span class="step-num">03</span>
+              <h3>Post-Launch Confirmation</h3>
+              <p>
+                Our team reaches out once operations launch in your locality to confirm availability.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="register" class="register-section">
+        <div class="container">
+          <div class="section-heading section-heading--center">
+            <span class="eyebrow">Interest Registration</span>
+            <h2>Join the MotoMitra Pre-Launch List</h2>
+            <p>
+              Preferred dates and time slots help us understand demand. They indicate your
+              preference only and do not represent live operational availability or a confirmed
+              booking.
+            </p>
+          </div>
+
+          <div class="register-shell">
+            <div id="registration-card-body">
+              <form id="registration-form" novalidate>
+                <div id="form-alert" class="form-alert" role="alert" hidden></div>
+
+                <div class="form-layout">
+                  <!-- Left Column: Rider & Pickup Address Details -->
+                  <div class="form-panel">
+                    <div class="panel-header">
+                      <h3>1. Your Details</h3>
+                      <p>Required so we can notify you when MotoMitra launches near you.</p>
+                    </div>
+
+                    <div class="field-group">
+                      <label for="full-name">
+                        Full Name <span class="req-mark" aria-hidden="true">*</span>
+                      </label>
+                      <input
+                        id="full-name"
+                        name="fullName"
+                        type="text"
+                        autocomplete="name"
+                        placeholder="e.g., Aarav Sharma"
+                        required
+                      />
+                      <p class="field-error" data-error-for="fullName" hidden></p>
+                    </div>
+
+                    <div class="field-row">
+                      <div class="field-group">
+                        <label for="phone">
+                          Mobile / WhatsApp Number <span class="req-mark" aria-hidden="true">*</span>
+                        </label>
+                        <input
+                          id="phone"
+                          name="phone"
+                          type="tel"
+                          inputmode="numeric"
+                          autocomplete="tel"
+                          placeholder="10-digit mobile number"
+                          required
+                        />
+                        <p class="field-error" data-error-for="phone" hidden></p>
+                      </div>
+
+                      <div class="field-group">
+                        <label for="email">Email Address <span class="opt-label">(Optional)</span></label>
+                        <input
+                          id="email"
+                          name="email"
+                          type="email"
+                          autocomplete="email"
+                          placeholder="you@example.com"
+                        />
+                        <p class="field-error" data-error-for="email" hidden></p>
+                      </div>
+                    </div>
+
+                    <div class="field-row">
+                      <div class="field-group">
+                        <label for="bike-model">
+                          Two-Wheeler Make &amp; Model <span class="opt-label">(Optional)</span>
+                        </label>
+                        <input
+                          id="bike-model"
+                          name="bikeModel"
+                          type="text"
+                          placeholder="e.g., Honda Activa 6G, RE Classic 350"
+                        />
+                      </div>
+
+                      <div class="field-group">
+                        <label for="service-interest">
+                          Service Interest <span class="opt-label">(Optional)</span>
+                        </label>
+                        <select id="service-interest" name="serviceInterest">
+                          <option value="">Just exploring / General updates</option>
+                          <option value="Periodic Servicing">Periodic Servicing</option>
+                          <option value="General Repair &amp; Inspection">
+                            General Repair &amp; Inspection
+                          </option>
+                          <option value="Battery / Electrical Check">
+                            Battery / Electrical Check
+                          </option>
+                          <option value="Pre-Launch Priority Access">
+                            Pre-Launch Priority Access
+                          </option>
+                        </select>
+                      </div>
+                    </div>
+
+                    <hr class="panel-divider" />
+
+                    <div class="panel-header">
+                      <h3>2. Pickup Location &amp; Address</h3>
+                      <p>Optional — helps us map pickup demand across neighbourhoods.</p>
+                    </div>
+
+                    <div class="field-group">
+                      <span class="field-label">
+                        Pickup Location <span class="opt-label">(Optional)</span>
+                      </span>
+                      <div class="pill-group pill-group--2" role="group" aria-label="Pickup Location">
+                        <button
+                          type="button"
+                          class="choice-pill"
+                          data-pickup-location="Home"
+                          aria-pressed="false"
+                        >
+                          <span class="choice-pill__icon" aria-hidden="true">🏠</span>
+                          <span>Home</span>
+                        </button>
+                        <button
+                          type="button"
+                          class="choice-pill"
+                          data-pickup-location="Office"
+                          aria-pressed="false"
+                        >
+                          <span class="choice-pill__icon" aria-hidden="true">🏢</span>
+                          <span>Office</span>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="field-group">
+                      <label for="pickup-locality">
+                        Pickup Locality <span class="opt-label">(Optional)</span>
+                      </label>
+                      <input
+                        id="pickup-locality"
+                        name="pickupLocality"
+                        type="text"
+                        placeholder="e.g., Indiranagar, Koramangala, HSR Layout"
+                      />
+                    </div>
+
+                    <div class="field-group">
+                      <label for="pickup-address">
+                        Pickup Address <span class="opt-label">(Optional)</span>
+                      </label>
+                      <textarea
+                        id="pickup-address"
+                        name="pickupAddress"
+                        rows="3"
+                        placeholder="House / Flat No., Building, Street, Landmark"
+                      ></textarea>
+                    </div>
+                  </div>
+
+                  <!-- Right Column: Preferred Pickup Date & Time Calendar -->
+                  <div class="form-panel form-panel--calendar">
+                    <div class="panel-header panel-header--flex">
+                      <div>
+                        <span class="preference-tag">Preferred Date Only • Not Confirmed Availability</span>
+                        <h3>3. Preferred Pickup Date &amp; Time</h3>
+                        <p>
+                          Optional for customers who are only exploring. Earliest preference starts
+                          2 days from today.
+                        </p>
+                      </div>
+                      <button
+                        type="button"
+                        id="clear-pickup-preference"
+                        class="text-link-btn"
+                        hidden
+                      >
+                        Clear preference
+                      </button>
+                    </div>
+
+                    <input type="hidden" id="preferred-pickup-date" name="preferredPickupDate" />
+
+                    <div class="selected-date-bar">
+                      <span id="selected-date-display" class="selected-date-pill">
+                        No date selected (optional for exploring)
+                      </span>
+                    </div>
+
+                    <div id="pickup-calendar" class="calendar-host"></div>
+                    <p class="field-error" data-error-for="preferredPickupDate" hidden></p>
+
+                    <div class="field-group">
+                      <span class="field-label">
+                        Date Flexibility <span class="opt-label">(Optional)</span>
+                      </span>
+                      <div class="pill-group pill-group--2" role="group" aria-label="Date Flexibility">
+                        <button
+                          type="button"
+                          class="choice-pill"
+                          data-flexibility="Flexible date"
+                          aria-pressed="false"
+                        >
+                          <span>Flexible date</span>
+                        </button>
+                        <button
+                          type="button"
+                          class="choice-pill"
+                          data-flexibility="Specific date"
+                          aria-pressed="false"
+                        >
+                          <span>Specific date</span>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="field-group" id="time-slots-group">
+                      <div class="label-with-badge">
+                        <span class="field-label">Preferred Pickup Time</span>
+                        <span id="time-required-badge" class="status-badge">Optional</span>
+                      </div>
+                      <div class="time-slot-grid" role="group" aria-label="Preferred Pickup Time">
+                        <button
+                          type="button"
+                          class="time-slot-btn"
+                          data-time-slot="Morning: 9 AM – 12 PM"
+                          aria-pressed="false"
+                        >
+                          <strong>Morning</strong>
+                          <span>9 AM – 12 PM</span>
+                        </button>
+                        <button
+                          type="button"
+                          class="time-slot-btn"
+                          data-time-slot="Afternoon: 12 PM – 3 PM"
+                          aria-pressed="false"
+                        >
+                          <strong>Afternoon</strong>
+                          <span>12 PM – 3 PM</span>
+                        </button>
+                        <button
+                          type="button"
+                          class="time-slot-btn"
+                          data-time-slot="Evening: 3 PM – 6 PM"
+                          aria-pressed="false"
+                        >
+                          <strong>Evening</strong>
+                          <span>3 PM – 6 PM</span>
+                        </button>
+                      </div>
+                      <p class="field-error" data-error-for="preferredPickupTime" hidden></p>
+                    </div>
+
+                    <div
+                      id="pickup-preference-notice"
+                      class="preference-notice"
+                      role="status"
+                      aria-live="polite"
+                      hidden
+                    >
+                      <span class="preference-notice__icon" aria-hidden="true">ℹ</span>
+                      <p id="pickup-preference-notice-text">
+                        Your preferred pickup date and time will be recorded as a request. Our team
+                        will confirm availability after launch.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-footer">
+                  <p class="disclaimer-text">
+                    Pre-launch validation only: selecting a preferred pickup date does not reserve
+                    a slot or confirm service availability.
+                  </p>
+                  <button type="submit" id="submit-registration-btn" class="btn btn-primary btn-lg">
+                    Register Pre-Launch Interest
+                  </button>
+                </div>
+              </form>
+            </div>
+
+            <!-- Post-submission confirmation -->
+            <div id="registration-success" class="success-panel" hidden>
+              <div class="success-icon" aria-hidden="true">✓</div>
+              <span class="tag-green">Interest Request Recorded</span>
+              <h3>Thank you for registering with MotoMitra!</h3>
+              <p class="success-message">
+                Your preferred pickup date and time will be recorded as a request. Our team will
+                confirm availability after launch.
+              </p>
+
+              <dl id="success-summary" class="success-summary"></dl>
+
+              <p id="success-mode-note" class="preview-mode-note" hidden>
+                <strong>Local Preview Mode:</strong> Google Sheets URL is not yet configured in
+                <code>js/config.js</code>, so this registration was saved locally in browser
+                storage.
+              </p>
+
+              <button type="button" id="register-another-btn" class="btn btn-ghost">
+                Submit Another Interest Request
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong>MotoMitra</strong>
+          <span>Doorstep Two-Wheeler Care • Pre-Launch Validation</span>
+        </div>
+        <p class="footer-copy">
+          Collecting early interest &amp; pickup preferences ahead of launch.
+        </p>
+      </div>
+    </footer>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
